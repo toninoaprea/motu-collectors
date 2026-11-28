@@ -3305,5 +3305,15 @@ window.MOTU_PHOTOS = {
   ],
   "preview": "img/characters/ori-cl-d-008-shelf.png?v=0xbihb",
   "thumb": "img/characters/ori-cl-d-008-thumb.webp?v=0xbihb"
+ },
+ "ori-cl-d-009": {
+  "images": [
+   "img/characters/ori-cl-d-009-1.webp?v=0xiqx3",
+   "img/characters/ori-cl-d-009-cb.webp?v=0xiqx3",
+   "img/characters/ori-cl-d-009-2.webp?v=0xiqx3",
+   "img/characters/ori-cl-d-009-3.webp?v=0xiqx3"
+  ],
+  "preview": "img/characters/ori-cl-d-009-shelf.png?v=0xiqx3",
+  "thumb": "img/characters/ori-cl-d-009-thumb.webp?v=0xiqx3"
  }
 };
