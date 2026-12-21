@@ -3663,8 +3663,8 @@ window.MOTU_PHOTOS = {
    "img/characters/ori-cl-tog-014-2.webp?v=xo030c",
    "img/characters/ori-cl-tog-014-3.webp?v=xo030c"
   ],
-  "preview": "img/characters/ori-cl-tog-014-shelf.png?v=xo030c",
-  "thumb": "img/characters/ori-cl-tog-014-thumb.webp?v=xo030c"
+  "preview": "img/characters/ori-cl-tog-014-shelf.png?v=xvopei",
+  "thumb": "img/characters/ori-cl-tog-014-thumb.webp?v=xvopei"
  },
  "ori-cl-tog-015": {
   "images": [
