@@ -353,6 +353,7 @@ window.MOTU_PHOTOS = {
  "ori-cl-thu-003": {
   "images": [
    "img/characters/ori-cl-thu-003-1.webp?v=h54fmw",
+   "img/characters/ori-cl-thu-003-cb.webp?v=9378xb",
    "img/characters/ori-cl-thu-003-2.webp?v=h54fmw",
    "img/characters/ori-cl-thu-003-3.webp?v=h54fmw"
   ],
